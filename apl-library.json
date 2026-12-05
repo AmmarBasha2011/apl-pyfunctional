@@ -1,0 +1,20 @@
+{
+  "name": "pyfunctional",
+  "package": "pyfunctional",
+  "version": "1.0.0",
+  "title": "مكتبة pyfunctional — مكتبة functional للغة APL للغة APL",
+  "description": "مكتبة functional للغة APL. كلمات عربية للغة APL تلف حزمة functional.",
+  "entry": "pyfunctional_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pyfunctional"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pyfunctional"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pyfunctional"
+}
